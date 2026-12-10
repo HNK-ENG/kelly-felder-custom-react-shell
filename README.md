@@ -56,6 +56,7 @@ Each `*_MFE_URL` in the shell must match `MFE_HOST:MFE_PORT` of that MFE.
 ### Install, Build and serve the production build
 
 ```bash
+npm run install:all  
 npm run build:all     # builds the three remotes, then the shell
 npm run preview:all   # serves each app's build on the same ports
 ```
