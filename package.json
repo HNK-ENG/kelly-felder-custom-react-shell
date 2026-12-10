@@ -1,0 +1,23 @@
+{
+  "name": "kelly-felder",
+  "private": true,
+  "description": "Kelly Felder storefront: a React app shell and three micro frontends integrated with Vite Module Federation. The shell on :5173 is the host; product-mfe (:30722), cart-mfe (:30723) and user-mfe (:30724) are remotes that also run standalone.",
+  "scripts": {
+    "install:all": "npm --prefix shell install && npm --prefix product-mfe install && npm --prefix cart-mfe install && npm --prefix user-mfe install",
+    "dev:all": "trap 'kill 0' EXIT INT TERM; npm --prefix shell run dev & npm --prefix product-mfe run dev & npm --prefix cart-mfe run dev & npm --prefix user-mfe run dev & wait",
+    "dev:shell": "npm --prefix shell run dev",
+    "dev:product": "npm --prefix product-mfe run dev",
+    "dev:cart": "npm --prefix cart-mfe run dev",
+    "dev:user": "npm --prefix user-mfe run dev",
+    "build:all": "npm --prefix product-mfe run build && npm --prefix cart-mfe run build && npm --prefix user-mfe run build && npm --prefix shell run build",
+    "preview:all": "trap 'kill 0' EXIT INT TERM; npm --prefix shell run preview & npm --prefix product-mfe run preview & npm --prefix cart-mfe run preview & npm --prefix user-mfe run preview & wait",
+    "preview:shell": "npm --prefix shell run preview",
+    "preview:product": "npm --prefix product-mfe run preview",
+    "preview:cart": "npm --prefix cart-mfe run preview",
+    "preview:user": "npm --prefix user-mfe run preview",
+    "typecheck:all": "npm --prefix shell run typecheck && npm --prefix product-mfe run typecheck && npm --prefix cart-mfe run typecheck && npm --prefix user-mfe run typecheck",
+    "lint:all": "npm --prefix shell run lint && npm --prefix product-mfe run lint && npm --prefix cart-mfe run lint && npm --prefix user-mfe run lint",
+    "format:check:all": "npm --prefix shell run format:check && npm --prefix product-mfe run format:check && npm --prefix cart-mfe run format:check && npm --prefix user-mfe run format:check",
+    "format:write:all": "npm --prefix shell run format && npm --prefix product-mfe run format && npm --prefix cart-mfe run format && npm --prefix user-mfe run format"
+  }
+}
