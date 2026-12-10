@@ -1,0 +1,7 @@
+/*
+ * No reset, no :root variables, no fonts: the page that hosts it owns those.
+ */
+@layer theme, base, components, utilities;
+@import 'tailwindcss/theme.css' theme(reference);
+@import '@hnk-eng/design-tokens/theme.css' theme(reference);
+@import 'tailwindcss/utilities.css' layer(utilities);
