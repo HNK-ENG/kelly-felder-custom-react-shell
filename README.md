@@ -1,5 +1,8 @@
 # Kelly Felder — a custom React shell with micro frontends
 
+[![Checks](https://github.com/HNK-ENG/kelly-felder-custom-react-shell/actions/workflows/checks.yml/badge.svg?branch=main)](https://github.com/HNK-ENG/kelly-felder-custom-react-shell/actions/workflows/checks.yml)
+[![E2E](https://github.com/HNK-ENG/kelly-felder-custom-react-shell/actions/workflows/e2e.yml/badge.svg?branch=main)](https://github.com/HNK-ENG/kelly-felder-custom-react-shell/actions/workflows/e2e.yml)
+
 ## Running the application
 
 ### What you need
