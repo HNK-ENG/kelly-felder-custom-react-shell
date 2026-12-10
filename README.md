@@ -31,10 +31,8 @@ The API then runs at <http://localhost:8000/api/>. In FLY's `.env`, set
 for example `http://localhost:30722`.
 
 ### 2. Create the `.env` files
-
-Each app reads its ports and URLs from a `.env` file in its folder. These
-files are not committed, and Vite stops with an error such as
-`SHELL_PORT is not set` if one is missing. Create them with these values:
+After you clone this repository, create a `.env` file in each of the four apps: shell/, product-mfe/, cart-mfe/ and user-mfe/.   
+Create them with these values:
 
 ```bash
 # shell/.env
@@ -54,19 +52,8 @@ MFE_PORT=30722
 
 Each `*_MFE_URL` in the shell must match `MFE_HOST:MFE_PORT` of that MFE.
 
-### 3. Install and run in development
 
-From the repository root:
-
-```bash
-npm run install:all   # install all four apps
-npm run dev:all       # start all four dev servers
-```
-
-Then open <http://localhost:5173/>. The shell loads the three remotes from
-their own servers, so all four must be running.
-
-### Build and serve the production build
+### Install, Build and serve the production build
 
 ```bash
 npm run build:all     # builds the three remotes, then the shell
@@ -74,19 +61,9 @@ npm run preview:all   # serves each app's build on the same ports
 ```
 
 Each app's build goes to its own `dist/` folder. Each remote's
-`dist/remoteEntry.js` is the file the shell loads.
+`dist/remoteEntry.js` is the file the shell loads. Then open <http://localhost:5173/>. The shell loads the three remotes from
+their own servers, so all four must be running.
 
-### Code checks
-
-```bash
-npm run typecheck:all
-npm run lint:all
-npm run format:check:all
-```
-
-Each app also has its own `dev`, `build`, `preview`, `typecheck`, `lint` and
-`format` scripts. CI runs the checks for every app on each push and pull
-request.
 
 ## Running the tests
 
